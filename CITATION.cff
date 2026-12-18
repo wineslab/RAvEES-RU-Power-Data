@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the paper below."
+type: dataset
+title: "RAvEES RU Power Dataset"
+repository: "https://github.com/wineslab/RAvEES-RU-Power-Data"
+license: CC-BY-SA-4.0
+authors:
+  - family-names: Shirkhani
+    given-names: Ravis
+    affiliation: "Northeastern University, USA"
+  - family-names: Elkael
+    given-names: Maxime
+    affiliation: "Northeastern University, USA"
+  - family-names: Polese
+    given-names: Michele
+    affiliation: "Northeastern University, USA"
+  - family-names: Kim
+    given-names: Minhyun
+    affiliation: "ETRI, Republic of Korea"
+  - family-names: Melodia
+    given-names: Tommaso
+    affiliation: "Northeastern University, USA"
+  - family-names: "D'Oro"
+    given-names: Salvatore
+    affiliation: "Northeastern University, USA"
+preferred-citation:
+  type: conference-paper
+  title: "RAvEES: RU-Aware Energy Efficient Scheduler"
+  authors:
+    - family-names: Shirkhani
+      given-names: Ravis
+      affiliation: "Northeastern University, USA"
+    - family-names: Elkael
+      given-names: Maxime
+      affiliation: "Northeastern University, USA"
+    - family-names: Polese
+      given-names: Michele
+      affiliation: "Northeastern University, USA"
+    - family-names: Kim
+      given-names: Minhyun
+      affiliation: "ETRI, Republic of Korea"
+    - family-names: Melodia
+      given-names: Tommaso
+      affiliation: "Northeastern University, USA"
+    - family-names: "D'Oro"
+      given-names: Salvatore
+      affiliation: "Northeastern University, USA"
+  collection-title: "IEEE Conference on Computer Communications (INFOCOM)"
+  year: 2027
